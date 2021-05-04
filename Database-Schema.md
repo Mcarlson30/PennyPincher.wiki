@@ -1,4 +1,4 @@
-https://app.quickdatabasediagrams.com/#/d/gz8gyn
+[[foo.jpg]]
 
 # `Users`
 | Column name | Data type | Details |
