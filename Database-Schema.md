@@ -1,4 +1,4 @@
-[[foo.jpg]]
+[[databaseSchema.png]]
 
 # `Users`
 | Column name | Data type | Details |
