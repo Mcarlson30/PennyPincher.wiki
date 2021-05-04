@@ -1,4 +1,4 @@
-![](databaseSchema.png)
+![](https://github.com/Mcarlson30/PennyPincher/blob/main/databaseSchema.png)
 
 # `Users`
 | Column name | Data type | Details |
