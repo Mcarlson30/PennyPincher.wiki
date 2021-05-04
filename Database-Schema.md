@@ -1,4 +1,4 @@
-[[databaseSchema.png]]
+![](databaseSchema.png)
 
 # `Users`
 | Column name | Data type | Details |
